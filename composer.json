@@ -1,0 +1,61 @@
+{
+    "name": "al-falaq/ics-export",
+    "description": "Deterministic ICS prayer-event export for al-falaq timetables.",
+    "keywords": ["islam", "prayer-times", "ics", "calendar", "export", "al-falaq"],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Al-Falaq maintainers",
+            "homepage": "https://github.com/Al-Falaq"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "al-falaq/al-falaq": "^0.6.0"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.0",
+        "phpstan/phpstan": "^2.0",
+        "phpstan/phpstan-strict-rules": "^2.0",
+        "phpunit/phpunit": "^11.0"
+    },
+    "suggest": {
+        "al-falaq/locale": "Project-authored FormatsLabels implementation for localized event names."
+    },
+    "autoload": {
+        "psr-4": {
+            "AlFalaq\\Export\\Ics\\": "src/"
+        },
+        "exclude-from-classmap": [
+            "tests/"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "AlFalaq\\Export\\Ics\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "platform": {
+            "php": "8.2.0"
+        }
+    },
+    "scripts": {
+        "lint": "find src tests -name '*.php' -print0 | xargs -0 -n1 php -l > /dev/null",
+        "cs": "php-cs-fixer fix --dry-run --diff",
+        "cs-fix": "php-cs-fixer fix",
+        "stan": "phpstan analyse --memory-limit=1G --no-progress",
+        "test": "phpunit",
+        "test-unit": "phpunit --no-coverage",
+        "validate:strict": "composer validate --strict --no-check-publish",
+        "ci": [
+            "@validate:strict",
+            "@lint",
+            "@cs",
+            "@stan",
+            "@test"
+        ]
+    }
+}
