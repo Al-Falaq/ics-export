@@ -1,9 +1,10 @@
 # al-falaq/ics-export
 
 [![CI](https://github.com/Al-Falaq/ics-export/actions/workflows/ci.yml/badge.svg)](https://github.com/Al-Falaq/ics-export/actions/workflows/ci.yml)
-[![Version](https://img.shields.io/badge/version-untagged-lightgrey.svg)](https://github.com/Al-Falaq/ics-export/tags)
-[![PHP Version](https://img.shields.io/badge/PHP-8.2%2B-777BB4.svg)](https://www.php.net/)
-[![License](https://img.shields.io/github/license/Al-Falaq/ics-export.svg)](LICENSE)
+[![Latest Version](https://img.shields.io/packagist/v/al-falaq/ics-export.svg)](https://packagist.org/packages/al-falaq/ics-export)
+[![Total Downloads](https://img.shields.io/packagist/dt/al-falaq/ics-export.svg)](https://packagist.org/packages/al-falaq/ics-export)
+[![PHP Version](https://img.shields.io/packagist/php-v/al-falaq/ics-export.svg)](https://www.php.net/)
+[![License](https://img.shields.io/packagist/l/al-falaq/ics-export.svg)](LICENSE)
 
 Deterministic ICS prayer-event export for
 [al-falaq/al-falaq](https://github.com/Al-Falaq/al-falaq) timetables.
