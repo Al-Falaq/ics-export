@@ -4,7 +4,7 @@
 [![Latest Version](https://img.shields.io/packagist/v/al-falaq/ics-export.svg)](https://packagist.org/packages/al-falaq/ics-export)
 [![Total Downloads](https://img.shields.io/packagist/dt/al-falaq/ics-export.svg)](https://packagist.org/packages/al-falaq/ics-export)
 [![PHP Version](https://img.shields.io/packagist/php-v/al-falaq/ics-export.svg)](https://www.php.net/)
-[![License](https://img.shields.io/packagist/l/al-falaq/ics-export.svg)](LICENSE)
+[![License](https://img.shields.io/github/license/Al-Falaq/ics-export.svg)](LICENSE)
 
 Deterministic ICS prayer-event export for
 [al-falaq/al-falaq](https://github.com/Al-Falaq/al-falaq) timetables.
